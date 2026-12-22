@@ -1,0 +1,133 @@
+/* Smart Study Planner - Authentication Page */
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #eee6ff, #d8c5f5, #f8f4ff);
+  font-family: Arial, sans-serif;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(75, 35, 120, 0.15);
+  text-align: center;
+}
+
+.auth-card h1 {
+  color: #54247a;
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.auth-subtitle {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.auth-card h2 {
+  color: #54247a;
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.auth-description {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.auth-input-group {
+  text-align: left;
+  margin-bottom: 18px;
+}
+
+.auth-input-group label {
+  display: block;
+  color: #444;
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 7px;
+}
+
+.auth-input-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d8c9e8;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+
+.auth-input-group input:focus {
+  border-color: #783fa5;
+  box-shadow: 0 0 5px rgba(120, 63, 165, 0.2);
+}
+
+.auth-submit {
+  width: 100%;
+  padding: 13px;
+  margin-top: 10px;
+  background: #713b91;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.auth-submit:hover {
+  background: #54247a;
+}
+
+.auth-submit:disabled {
+  background: #a98cba;
+  cursor: not-allowed;
+}
+
+.auth-error {
+  color: #d62828;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.auth-switch {
+  margin-top: 25px;
+  color: #666;
+  font-size: 14px;
+}
+
+.auth-switch button {
+  margin-left: 5px;
+  background: none;
+  border: none;
+  color: #713b91;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.auth-switch button:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 25px 20px;
+  }
+
+  .auth-card h1 {
+    font-size: 21px;
+  }
+}
