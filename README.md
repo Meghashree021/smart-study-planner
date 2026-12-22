@@ -156,3 +156,24 @@ III B.Sc. Computer Science (Artificial Intelligence)
 ## GitHub Repository
 
 https://github.com/Meghashree021/smart-study-planner
+## AI Prompts Used During Development
+
+### Prompt 1: Frontend Development
+**Prompt:** Create a responsive Smart Study Planner dashboard using React with a modern purple theme. Include a form to add study sessions and display study tasks.
+
+**Changes made:** Customized the UI with a Royal Plum purple theme and adjusted the layout.
+
+### Prompt 2: Backend Development
+**Prompt:** Develop REST API endpoints using Node.js and Express for creating, reading, updating and deleting study sessions. Connect the application to MongoDB.
+
+**Changes made:** Updated the API routes and connected them with the MongoDB database.
+
+### Prompt 3: User Authentication
+**Prompt:** Implement user registration and login using React, Express, MongoDB, bcryptjs and JWT authentication.
+
+**Changes made:** Integrated authentication with the frontend and protected the task routes.
+
+### Prompt 4: Daily Progress Dashboard
+**Prompt:** Create a daily progress dashboard that displays total study sessions, completed sessions, pending sessions and total study time.
+
+**Changes made:** Connected the dashboard to the backend progress API and corrected the progress calculations.
