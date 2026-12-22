@@ -195,6 +195,8 @@ Application screenshots are available in the `screenshots` folder.
 
 **Live Application:** Not deployed. The application can be demonstrated locally through a screen recording.
 
+##**DEMO VIDEO**:[https://drive.google.com/file/d/1Y73auil62BetiRVKd-fc9xi09kZEzgLJ/view?usp=drivesdk]
+
 ## Conclusion
 
 The Smart Study Planner helps students organize their study activities, manage their daily schedules and monitor their learning progress through a simple and user-friendly interface.
