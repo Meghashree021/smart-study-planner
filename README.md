@@ -177,3 +177,8 @@ https://github.com/Meghashree021/smart-study-planner
 **Prompt:** Create a daily progress dashboard that displays total study sessions, completed sessions, pending sessions and total study time.
 
 **Changes made:** Connected the dashboard to the backend progress API and corrected the progress calculations.
+## Test Login
+
+Email: demo@gmail.com
+
+Password: Demo@123
